@@ -1,0 +1,21 @@
+{
+  "name": "cowork-plugins",
+  "description": "Chris Tyson's bundled plugin marketplace for Claude Cowork (plugins vendored directly, no submodules)",
+  "owner": {
+    "name": "realchristyson",
+    "url": "https://github.com/realchristyson"
+  },
+  "plugins": [
+    {
+      "name": "insane-search",
+      "description": "Resilient public-page reader — adaptively accesses blocked sites (X/Twitter, Reddit, YouTube, Stack Overflow, LinkedIn, Medium, Substack, arXiv) without API keys when a normal fetch gets blocked.",
+      "source": "./plugins/insane-search",
+      "category": "development",
+      "tags": [
+        "web-access",
+        "search",
+        "webfetch"
+      ]
+    }
+  ]
+}
